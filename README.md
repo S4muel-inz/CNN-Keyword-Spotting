@@ -81,7 +81,7 @@ Channels:
 
 Below is the CNN architecture used in this project:
 
-![Model Architecture](CNN_keyword_spotting\CNN_Keyword-Spotting\docs\model_architecture.png)
+![Model Architecture](CNN_Keyword-Spotting/docs/model_architecture.png)
 
 
 Total parameters: **46,627**
@@ -93,7 +93,7 @@ The architecture is optimized using:
 * Global average pooling
 * Minimal dense layers
 
----
+----
 
 ## Training
 
