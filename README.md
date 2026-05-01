@@ -81,7 +81,7 @@ Channels:
 
 Below is the CNN architecture used in this project:
 
-![Model Architecture](CNN_Keyword-Spotting/docs/model_architecture.png)
+![Model Architecture](docs/model_architecture.png)
 
 
 Total parameters: **46,627**
